@@ -28,7 +28,7 @@
             </HBox>
             <AnchorPane layoutX="8.0" layoutY="148.0" prefHeight="349.0" prefWidth="200.0">
                <children>
-                  <Label layoutX="51.0" layoutY="5.0" prefHeight="18.0" prefWidth="98.0" text="Abod Jamal" textFill="WHITE">
+                  <Label layoutX="51.0" layoutY="5.0" prefHeight="18.0" prefWidth="98.0" text="Abd Alrahman Shohada" textFill="WHITE">
                      <font>
                         <Font name="Arial Bold" size="14.0" />
                      </font>
@@ -75,7 +75,7 @@
                      <children>
                         <HBox prefHeight="42.0" prefWidth="558.0">
                            <children>
-                              <Label prefHeight="40.0" prefWidth="351.0" text="Name: Abod Jamal" textFill="WHITE">
+                              <Label prefHeight="40.0" prefWidth="351.0" text="Name: Abd Alrahman Shohada" textFill="WHITE">
                                  <font>
                                     <Font size="16.0" />
                                  </font>
