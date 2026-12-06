@@ -5,6 +5,8 @@
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> A JavaFX desktop app for running a small digital store — accounts, products, and a PDF library, all in one dark-themed window.
+
 **Deep World** is a comprehensive, high-fidelity Desktop Management System built with **JavaFX**. It features a modern, dark-themed UI (Red & Black) designed for high-performance administrative tasks, product management, and digital content distribution.
 
 ---
@@ -55,7 +57,7 @@
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Java Development Kit (JDK) 17 or higher.
+- Java Development Kit (JDK) 24 (the NetBeans project sets `javac.source=24`; lower it in `nbproject/project.properties` if you are on an older JDK).
 - JavaFX SDK configured in your IDE.
 - MySQL Server installed and running.
 
@@ -66,8 +68,8 @@
    cd Deep-World-Management-System
    ```
 2. **Database Setup**:
-   - Import the provided SQL schema (if available) or create a database named `TestDB`.
-   - Update the connection strings in the source code with your MySQL credentials.
+   - Create a MySQL database named `deep_word`.
+   - Update the connection string and credentials in `src/deep_word/DB_deepword.java` to match your local MySQL user.
 3. **Open in IDE**:
    - Import the project into **NetBeans**, **IntelliJ IDEA**, or **Eclipse**.
    - Ensure JavaFX libraries are added to the project's classpath.
@@ -78,19 +80,25 @@
 
 ## 👨‍💻 Developer
 
-**Abod Jamal** — Software Developer & Computer Science Student  
+**Abd Alrahman Shohada** — Software Developer & Computer Science Student  
 Passionate about building secure desktop applications, clean architectures, and modern UI/UX experiences. Based in Gaza, Palestine.
 
 ### 🌐 Connect With Me
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?logo=telegram)](https://t.me/xw_25aa)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white)](https://instagram.com/xw_.0)
 [![GitHub](https://img.shields.io/badge/GitHub-abodjmal2004-black?logo=github)](https://github.com/abodjmal2004)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abod%20Jamal-blue?logo=linkedin)](https://www.linkedin.com/in/abod-jamal-dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abd%20Alrahman%20Shohada-blue?logo=linkedin)](https://www.linkedin.com/in/abod-jamal-dev/)
+
+---
+
+## 🤝 Contributing
+
+This started as a university project and it is still growing, so help is genuinely useful — a missing FXML validation, a cleaner DAO, or a screen that behaves badly on a small laptop. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, then open an issue or a PR. If you want something small to start with, look at the issues labelled [`good first issue`](https://github.com/abodjmal2004/Deep-World-Management-System/labels/good%20first%20issue). Be kind — the [Code of Conduct](CODE_OF_CONDUCT.md) applies to everyone here.
 
 ---
 
 ## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. Copyright (c) 2026 Abd Alrahman Shohada.
 
 ---
 <p align="center">

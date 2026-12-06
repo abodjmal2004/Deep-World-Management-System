@@ -1,0 +1,36 @@
+# Compiled output
+build/
+dist/
+out/
+*.class
+*.jar
+*.war
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# IntelliJ IDEA / Eclipse / VS Code
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# JavaFX / Maven / Gradle caches
+.gradle/
+target/
+dependency-reduced-pom.xml
+
+# Database dumps and local config
+*.sql
+*.dump
+config.properties
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
